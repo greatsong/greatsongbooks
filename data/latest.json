@@ -1,6 +1,6 @@
 {
  "ai-literacy-newspaper": {
-  "t": "2026-12-18T10:18:29+09:00",
+  "t": "2026-12-19T10:06:30+09:00",
   "book": "ai-literacy-newspaper",
   "kyobo": {
    "rank": [],
@@ -143,11 +143,11 @@
     "059": 0,
     "087": 1,
     "004": 1,
-    "002": 3,
+    "002": 2,
     "005": 1,
     "024": 1,
     "045": 1,
-    "039": 0,
+    "039": 1,
     "031": 1,
     "028": 1,
     "034": 1,
@@ -157,7 +157,7 @@
    "storeTotal": 37
   },
   "yes24": {
-   "salesIndex": 5253,
+   "salesIndex": 5283,
    "reviewScore": 10.0,
    "onelineCount": 0,
    "ratingDist": [
@@ -187,7 +187,7 @@
   },
   "aladin": {
    "itemId": "401134097",
-   "salesPoint": 640,
+   "salesPoint": 625,
    "reviewCount": 34,
    "commentCount": 1,
    "rank": []
@@ -199,7 +199,7 @@
   }
  },
  "9791173576294": {
-  "t": "2026-12-18T10:18:29+09:00",
+  "t": "2026-12-19T10:06:30+09:00",
   "book": "9791173576294",
   "kyobo": {
    "rank": [],
@@ -345,7 +345,7 @@
    "storeTotal": 34
   },
   "yes24": {
-   "salesIndex": 1845,
+   "salesIndex": 1785,
    "reviewScore": 10.0,
    "onelineCount": 0,
    "ratingDist": [
@@ -395,7 +395,7 @@
   },
   "aladin": {
    "itemId": "399320263",
-   "salesPoint": 627,
+   "salesPoint": 602,
    "reviewCount": 28,
    "commentCount": 1,
    "rank": []
@@ -407,7 +407,7 @@
   }
  },
  "9791173576287": {
-  "t": "2026-12-18T10:18:29+09:00",
+  "t": "2026-12-19T10:06:30+09:00",
   "book": "9791173576287",
   "kyobo": {
    "rank": [],
@@ -553,7 +553,7 @@
    "storeTotal": 34
   },
   "yes24": {
-   "salesIndex": 2517,
+   "salesIndex": 2457,
    "reviewScore": 10.0,
    "onelineCount": 3,
    "ratingDist": [
@@ -583,7 +583,7 @@
   },
   "aladin": {
    "itemId": "391279953",
-   "salesPoint": 684,
+   "salesPoint": 653,
    "reviewCount": 22,
    "commentCount": 1,
    "rank": []
@@ -595,7 +595,7 @@
   }
  },
  "9791173576270": {
-  "t": "2026-12-18T10:18:29+09:00",
+  "t": "2026-12-19T10:06:30+09:00",
   "book": "9791173576270",
   "kyobo": {
    "rank": [],
@@ -747,7 +747,7 @@
    "storeTotal": 29
   },
   "yes24": {
-   "salesIndex": 3603,
+   "salesIndex": 3537,
    "reviewScore": 9.9,
    "onelineCount": 2,
    "ratingDist": [
@@ -777,7 +777,7 @@
   },
   "aladin": {
    "itemId": "379190660",
-   "salesPoint": 1176,
+   "salesPoint": 1148,
    "reviewCount": 17,
    "commentCount": 0,
    "rank": []
@@ -789,7 +789,7 @@
   }
  },
  "9791140715411": {
-  "t": "2026-12-18T10:18:29+09:00",
+  "t": "2026-12-19T10:06:30+09:00",
   "book": "9791140715411",
   "kyobo": {
    "rank": [],
@@ -797,7 +797,7 @@
    "reviewScore": 10,
    "price": 22500,
    "status": "판매중",
-   "online": -2,
+   "online": 0,
    "likeCount": 23,
    "flags": {
     "mdChoice": false,
@@ -944,7 +944,7 @@
   },
   "aladin": {
    "itemId": "371134314",
-   "salesPoint": 821,
+   "salesPoint": 801,
    "reviewCount": 0,
    "commentCount": 1,
    "rank": [
@@ -961,7 +961,7 @@
   }
  },
  "9791194383222": {
-  "t": "2026-12-18T10:18:29+09:00",
+  "t": "2026-12-19T10:06:30+09:00",
   "book": "9791194383222",
   "kyobo": {
    "rank": [],
@@ -1107,7 +1107,7 @@
    "storeTotal": 4
   },
   "yes24": {
-   "salesIndex": 1452,
+   "salesIndex": 1554,
    "reviewScore": 10.0,
    "onelineCount": 1,
    "ratingDist": [
@@ -1143,7 +1143,7 @@
    "rank": [
     {
      "label": "자바 주간",
-     "rank": 7
+     "rank": 6
     }
    ]
   },
@@ -1154,7 +1154,7 @@
   }
  },
  "9791163467830": {
-  "t": "2026-12-18T10:18:29+09:00",
+  "t": "2026-12-19T10:06:30+09:00",
   "book": "9791163467830",
   "kyobo": {
    "rank": [],
@@ -1309,7 +1309,7 @@
   },
   "aladin": {
    "itemId": "360198605",
-   "salesPoint": 356,
+   "salesPoint": 348,
    "reviewCount": 0,
    "commentCount": 3,
    "rank": []
@@ -1321,7 +1321,7 @@
   }
  },
  "9788925420196": {
-  "t": "2026-12-18T10:18:29+09:00",
+  "t": "2026-12-19T10:06:30+09:00",
   "book": "9788925420196",
   "kyobo": {
    "rank": [],
@@ -1476,7 +1476,7 @@
   },
   "aladin": {
    "itemId": "359876201",
-   "salesPoint": 306,
+   "salesPoint": 286,
    "reviewCount": 0,
    "commentCount": 0,
    "rank": []
@@ -1488,7 +1488,7 @@
   }
  },
  "9791140708277": {
-  "t": "2026-12-18T10:18:29+09:00",
+  "t": "2026-12-19T10:06:30+09:00",
   "book": "9791140708277",
   "kyobo": {
    "rank": [],
@@ -1634,7 +1634,7 @@
    "storeTotal": 4
   },
   "yes24": {
-   "salesIndex": 1248,
+   "salesIndex": 1308,
    "reviewScore": 9.5,
    "onelineCount": 4,
    "ratingDist": [
@@ -1662,20 +1662,20 @@
    "rank": [
     {
      "label": "OS/데이터베이스",
-     "rank": 38
+     "rank": 21
     }
    ],
-   "rankText": "베스트 OS/데이터베이스 38위 | IT 모바일 top20 1주"
+   "rankText": "베스트 OS/데이터베이스 21위 | IT 모바일 top20 1주"
   },
   "aladin": {
    "itemId": "334131360",
-   "salesPoint": 824,
+   "salesPoint": 819,
    "reviewCount": 12,
    "commentCount": 0,
    "rank": [
     {
      "label": "확률/통계학 주간",
-     "rank": 16
+     "rank": 17
     }
    ]
   },
@@ -1686,7 +1686,7 @@
   }
  },
  "9788925418612": {
-  "t": "2026-12-18T10:18:29+09:00",
+  "t": "2026-12-19T10:06:30+09:00",
   "book": "9788925418612",
   "kyobo": {
    "rank": [],
@@ -1770,7 +1770,7 @@
   },
   "aladin": {
    "itemId": "335801870",
-   "salesPoint": 67,
+   "salesPoint": 57,
    "reviewCount": 0,
    "commentCount": 0,
    "rank": []
@@ -1782,7 +1782,7 @@
   }
  },
  "9791165217891": {
-  "t": "2026-12-18T10:18:29+09:00",
+  "t": "2026-12-19T10:06:30+09:00",
   "book": "9791165217891",
   "kyobo": {
    "rank": [],
@@ -1899,7 +1899,7 @@
   }
  },
  "9791160507812": {
-  "t": "2026-12-18T10:18:29+09:00",
+  "t": "2026-12-19T10:06:30+09:00",
   "book": "9791160507812",
   "kyobo": {
    "rank": [],
@@ -2073,10 +2073,10 @@
    "rank": [
     {
      "label": "OS/데이터베이스",
-     "rank": 25
+     "rank": 28
     }
    ],
-   "rankText": "베스트 OS/데이터베이스 25위 | IT 모바일 top20 15주"
+   "rankText": "베스트 OS/데이터베이스 28위 | IT 모바일 top20 15주"
   },
   "aladin": {
    "itemId": "189862640",
