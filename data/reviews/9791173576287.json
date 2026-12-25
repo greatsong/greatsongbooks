@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:19:54+09:00",
+ "updated": "2026-12-25T11:17:19+09:00",
  "kyobo": [
   {
    "id": "k17142718",
@@ -1031,8 +1031,5 @@
    "likes": 0,
    "purchased": false
   }
- ],
- "errors": [
-  "aladin: TimeoutError: The read operation timed out"
  ]
 }
